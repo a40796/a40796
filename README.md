@@ -4,7 +4,7 @@ Full-stack web developer with 5+ years of experience shipping production systems
 
 #### 🚀 Featured project
 
-**[家暮らし · iegurashi](https://github.com/a40796/iegurashi)** — a full-stack family life hub: finance tracking with automatic income-allocation rules, a chores Kanban board with rotation, a shared shopping list, baby growth tracking with a photo/video timeline, and LINE bill reminders. One Vue/Quasar codebase ships as Web (PWA), Android/iOS, and desktop from a shared Node/Express/PostgreSQL API.
+**[家暮らし · iegurashi](https://github.com/a40796/iegurashi)** — a full-stack family life hub: finance tracking with automatic income-allocation rules, a chores Kanban board with rotation, a shared shopping list, baby growth tracking with a photo/video timeline. One Vue/Quasar codebase ships as Web (PWA), Android/iOS, and desktop from a shared Node/Express/PostgreSQL API.
 
 🔗 [Live demo](https://app.kansoapp.org/#/) · [Source](https://github.com/a40796/iegurashi)
 
