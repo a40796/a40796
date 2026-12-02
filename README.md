@@ -17,6 +17,4 @@ Full-stack web developer with 5+ years of experience shipping production systems
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-#### 📊 GitHub stats
 
-![Albert's GitHub stats](https://github-readme-stats.vercel.app/api?username=a40796&show_icons=true&hide_border=true&theme=default)
