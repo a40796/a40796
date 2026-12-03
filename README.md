@@ -2,11 +2,15 @@
 
 Full-stack web developer with 5+ years of experience shipping production systems — Vue/Quasar on the front end, Node.js/Express and PHP on the back end, PostgreSQL underneath. Previously built the front end for **AI Platform**, a large-scale AI video platform. Comfortable owning a feature end-to-end — UI, API design, database schema — and collaborating with cross-border teams to ship it.
 
-#### 🚀 Featured project
+#### 🚀 Featured projects
 
 **[家暮らし · iegurashi](https://github.com/a40796/iegurashi)** — a full-stack family life hub: finance tracking with automatic income-allocation rules, a chores Kanban board with rotation, a shared shopping list, baby growth tracking with a photo/video timeline. One Vue/Quasar codebase ships as Web (PWA), Android/iOS, and desktop from a shared Node/Express/PostgreSQL API.
 
 🔗 [Live demo](https://app.kansoapp.org/#/) · [Source](https://github.com/a40796/iegurashi)
+
+**[絵日和 · ebiyori](https://github.com/a40796/ebiyori)** — an all-in-one drawing studio for UI design, illustration and 3D on one warm paper canvas: a UI editor that generates Next.js code, a layered illustration canvas with pressure-sensitive brushes, and a three.js scene editor with materials and `.glb` export. Built with Next.js, React and React Three Fiber, with JWT accounts and auto-save to PostgreSQL.
+
+🔗 [Live demo](https://draw.kansoapp.org) · [Source](https://github.com/a40796/ebiyori)
 
 #### 🛠️ Tech stack
 
@@ -15,6 +19,9 @@ Full-stack web developer with 5+ years of experience shipping production systems
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 
