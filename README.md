@@ -12,6 +12,10 @@ Full-stack web developer with 5+ years of experience shipping production systems
 
 🔗 [Live demo](https://draw.kansoapp.org) · [Source](https://github.com/a40796/ebiyori)
 
+**[Gemma API](https://github.com/a40796/gemma-api)** — a self-hosted LLM API that runs Google Gemma locally via Ollama on a home PC and serves it to the internet through a Cloudflare Tunnel, with no open ports. Node.js/Express with JWT auth, invite-code registration with scrypt-hashed passwords, rate limiting, streaming chat over Server-Sent Events, an OpenAPI spec with hand-written API docs, and a lightweight chat web UI.
+
+🔗 [Live demo](https://ai.kansoapp.org) · [API docs](https://ai.kansoapp.org/docs) · [Source](https://github.com/a40796/gemma-api)
+
 #### 🛠️ Tech stack
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
@@ -23,5 +27,7 @@ Full-stack web developer with 5+ years of experience shipping production systems
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 
