@@ -12,9 +12,9 @@ Full-stack web developer with 5+ years of experience shipping production systems
 
 🔗 [Live demo](https://draw.kansoapp.org) · [Source](https://github.com/a40796/ebiyori)
 
-**[Gemma API](https://github.com/a40796/gemma-api)** — a self-hosted LLM API that runs Google Gemma via Ollama and serves it securely through a Cloudflare Tunnel, with no open ports. Node.js/Express with JWT auth, invite-code registration with scrypt-hashed passwords, rate limiting, streaming chat over Server-Sent Events, an OpenAPI spec with hand-written API docs, and a lightweight chat web UI.
+**[言の葉 · kotonoha](https://github.com/a40796/gemma-api)** — a self-hosted AI chat app and API built on Google Gemma via Ollama, served securely through a Cloudflare Tunnel with no open ports. The model decides on its own when to search the web (tool calling) and answers with cited sources. Node.js/Express with JWT auth, invite-code registration with scrypt-hashed passwords, rate limiting, streaming over Server-Sent Events, an OpenAPI spec with hand-written docs, and a washi-paper chat UI with Markdown rendering.
 
-🔗 [API docs](https://ai.kansoapp.org/docs) · [Source](https://github.com/a40796/gemma-api)
+🔗 [Live demo](https://ai.kansoapp.org) · [API docs](https://ai.kansoapp.org/docs) · [Source](https://github.com/a40796/gemma-api)
 
 #### 🛠️ Tech stack
 
