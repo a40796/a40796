@@ -16,6 +16,10 @@ Full-stack web developer with 5+ years of experience shipping production systems
 
 🔗 [Live demo](https://ai.kansoapp.org) · [API docs](https://ai.kansoapp.org/docs) · [Source](https://github.com/a40796/gemma-api)
 
+**[ParkGIS · 即時停車地圖](https://github.com/a40796/parking-web-gis)** — a real-time parking map for Taiwan. A background scheduler syncs 1,700+ Taipei car parks and their live free spaces from the government TDX open-data API every two minutes into PostGIS, and the map lets you search by viewport, radius or a hand-drawn polygon, estimate parking fees, filter by height limit or EV charging, and plan a drive-then-walk route. Quasar/Vue 3 with MapLibre GL and Turf.js on an Express/TypeScript API, self-hosted through a Cloudflare Tunnel.
+
+🔗 [Live demo](https://parking.kansoapp.org) · [Source](https://github.com/a40796/parking-web-gis)
+
 #### 🛠️ Tech stack
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
@@ -27,6 +31,8 @@ Full-stack web developer with 5+ years of experience shipping production systems
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MapLibre](https://img.shields.io/badge/MapLibre_GL-396CB2?style=flat-square&logo=maplibre&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
