@@ -6,13 +6,17 @@ Full-stack web developer with 5+ years of experience shipping production systems
 
 **[家暮らし · iegurashi](https://github.com/a40796/iegurashi)** — a full-stack family life hub: finance tracking with automatic income-allocation rules, a chores Kanban board with rotation, a shared shopping list, baby growth tracking with a photo/video timeline. One Vue/Quasar codebase ships as Web (PWA), Android/iOS, and desktop from a shared Node/Express/PostgreSQL API.
 
-🔗 [Live demo](https://app.kansoapp.org/#/) · [Source](https://github.com/a40796/iegurashi)
+✨ **New — AI bookkeeping, powered by my self-hosted Gemma:** type *"昨天全聯買菜 486、午餐 150"* and it splits into two entries with date, category, amount and store, ready to confirm. Ask *"how much did I spend on food this month?"* and the model calls tools that run parameterized SQL against your own ledger, so every number comes from real data. Snap a receipt and it extracts the total, date, store and line items. Credentials stay server-side, and ledger data never goes to a third-party AI service.
+
+<img src="https://raw.githubusercontent.com/a40796/iegurashi/main/docs/images/ai-chat-entry.png" alt="家暮らし AI bookkeeping: chat entry and ledger Q&A" width="560">
+
+🔗 [Live demo](https://app.kansoapp.org/#/) · [Source](https://github.com/a40796/iegurashi) · [AI bookkeeping](https://github.com/a40796/iegurashi#-ai-記帳用說的就能記帳)
 
 **[絵日和 · ebiyori](https://github.com/a40796/ebiyori)** — an all-in-one drawing studio for UI design, illustration and 3D on one warm paper canvas: a UI editor that generates Next.js code, a layered illustration canvas with pressure-sensitive brushes, and a three.js scene editor with materials and `.glb` export. Built with Next.js, React and React Three Fiber, with JWT accounts and auto-save to PostgreSQL.
 
 🔗 [Live demo](https://draw.kansoapp.org) · [Source](https://github.com/a40796/ebiyori)
 
-**[言の葉 · kotonoha](https://github.com/a40796/gemma-api)** — a self-hosted AI chat app and API built on Google Gemma via Ollama, served securely through a Cloudflare Tunnel with no open ports. The model decides on its own when to search the web (tool calling) and answers with cited sources. Node.js/Express with JWT auth, invite-code registration with scrypt-hashed passwords, rate limiting, streaming over Server-Sent Events, an OpenAPI spec with hand-written docs, and a washi-paper chat UI with Markdown rendering.
+**[言の葉 · kotonoha](https://github.com/a40796/gemma-api)** — a self-hosted AI chat app and API built on Google Gemma via Ollama, served securely through a Cloudflare Tunnel with no open ports. The model decides on its own when to search the web (tool calling) and answers with cited sources. Also accepts images and JSON-Schema structured output, which powers 家暮らし's receipt recognition. Node.js/Express with JWT auth, invite-code registration with scrypt-hashed passwords, rate limiting, streaming over Server-Sent Events, an OpenAPI spec with hand-written docs, and a washi-paper chat UI with Markdown rendering.
 
 🔗 [Live demo](https://ai.kansoapp.org) · [API docs](https://ai.kansoapp.org/docs) · [Source](https://github.com/a40796/gemma-api)
 
